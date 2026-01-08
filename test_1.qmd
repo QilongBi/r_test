@@ -24,6 +24,7 @@ print("hello_world")
 print("this is a test")
 #I add a comment
 #I add another comment
+#test
 ```
 
 The `echo: false` option disables the printing of code (only output is displayed).
